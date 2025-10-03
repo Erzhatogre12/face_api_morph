@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+face-recognition
+psycopg2-binary
+Pillow
+numpy
+python-dotenv
+werkzeug
